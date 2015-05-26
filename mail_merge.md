@@ -6,20 +6,20 @@ Hier word stap vir stap verduidelik hoe om die kwartaal punt klaslys, wat gebrui
 Nadat die dokument oop gemaak was, moet die SQL funksies aktiveer word.
 Klik YES in die venster wat oop maak:
 
-![http://wiki.kwartaal-punte.googlecode.com/git/allowSQL.jpg](http://wiki.kwartaal-punte.googlecode.com/git/allowSQL.jpg)
+https://raw.githubusercontent.com/wiki/JanusErasmus/kwartaal-punte/allowSQL.jpg](https://raw.githubusercontent.com/wiki/JanusErasmus/kwartaal-punte/allowSQL.jpg)
 
 ### Excel file word nie gevind nie ###
 Wanneer die volgende venster oop maak, beteken dit dat die Excel klaslys nie meer op dieselfde plek is nie...
 
-http://wiki.kwartaal-punte.googlecode.com/git/notFindObject.JPG
+https://raw.githubusercontent.com/wiki/JanusErasmus/kwartaal-punte/notFindObject.JPG
 
 Klik OK. Die volgende venster wil dan he die Excel file moet gegee word. Maak hom net toe, deur Cancel te klik.
 
-http://wiki.kwartaal-punte.googlecode.com/git/linkProperties.JPG
+https://raw.githubusercontent.com/wiki/JanusErasmus/kwartaal-punte/linkProperties.JPG
 
 Die volgende fout sal dan vertoon word:
 
-http://wiki.kwartaal-punte.googlecode.com/git/databaseError.JPG
+https://raw.githubusercontent.com/wiki/JanusErasmus/kwartaal-punte/databaseError.JPG
 
 Maak maar net toe...
 Die volgende venster maak dan oop wat ons toe laat om na die regte Excel kalslys te Browse:
