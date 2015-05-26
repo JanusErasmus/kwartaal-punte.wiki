@@ -21,4 +21,4 @@ Daarna moet YES gekies word sodat die nodige SQL funksies geroep kan word om die
 #### Selekteer leerling name ####
 
 Die name van die leerlinge vir wie die verslae gegenereer moet word kan gekies word.
-[Hier](mail_merge_klaslys.md) is 'n stap vir stap verduideliking daarvoor
+[Hier](https://github.com/JanusErasmus/kwartaal-punte/wiki/mail_merge_klaslys) is 'n stap vir stap verduideliking daarvoor
