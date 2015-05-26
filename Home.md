@@ -16,7 +16,7 @@ Verslae van die punte kan vir elke kind gegenereer word
 #### Eerste verslag ####
 Wanneer die Word dokument oop gemaak word. Moet daar die eerste keer gewys word waar is die Excel klaslys.
 Daarna moet YES gekies word sodat die nodige SQL funksies geroep kan word om die name te SELECT wat daarin voorkom.
-[[Hier|mail_merge.md]] is 'n stap vir stap verduideliking
+[[Hier|https://github.com/JanusErasmus/kwartaal-punte/wiki/mail_merge]] is 'n stap vir stap verduideliking
 
 #### Selekteer leerling name ####
 
