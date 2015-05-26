@@ -7,7 +7,7 @@ Volg die stappe in: [Stel Mail merge op](https://github.com/JanusErasmus/kwartaa
 
 Maak die Mailings tab oop:
 
-http://wiki.kwartaal-punte.googlecode.com/git/mailingsTab.JPG
+![](https://raw.githubusercontent.com/wiki/JanusErasmus/kwartaal-punte/mailingsTab.JPG)
 
   * Selekeer of klik **Edit recipent list**
   * 'n Venster maak dan oop wat die lys soos dit was in die Excel klaslys sal vertoon.
