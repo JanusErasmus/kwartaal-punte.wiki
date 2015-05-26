@@ -31,6 +31,6 @@ Die volgende venster maak dan oop wat ons toe laat om na die regte Excel kalslys
     * Kies die derde tabel van bo af, Die eerste twee is die 'view' opstellings...
   * Die form behoort dan oop te maak met die klaslys name daarin
 
-Volg die stappe [hier](mail_merge_klaslys.md) om die name in klaslys te kies wat gegenereer moet word
+Volg die stappe [hier](https://github.com/JanusErasmus/kwartaal-punte/wiki/mail_merge_klaslys) om die name in klaslys te kies wat gegenereer moet word
 
 
