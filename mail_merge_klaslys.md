@@ -1,7 +1,7 @@
 # Stel Klaslys name op vir kwartaal punt verslae #
 
 Wanneer die Word dokument oop gemaak is met die regte Excel dokument. Die name van die leerlinge in die klaslys kan selekteer word om verlsae voor op te stel.
-Volg die stappe in: [Stel Mail merge op](mail_merge.md) om die regte Excel klaslys op te stel
+Volg die stappe in: [Stel Mail merge op](https://github.com/JanusErasmus/kwartaal-punte/wiki/mail_merge) om die regte Excel klaslys op te stel
 
 ## Kies leerling name ##
 
